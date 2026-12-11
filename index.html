@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>taNtak - Good Food, Good Mood</title>
+  
+  <!-- Google Fonts: Playfair Display (Serif untuk Headline) & Plus Jakarta Sans (Body & Nav) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS Output -->
+  <link href="./src/output.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-serif-display {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+<body class="bg-[#FCF6EC] text-[#353D45] antialiased">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-[#FCF6EC]/95 backdrop-blur-sm border-b border-[#E8DFD1]">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Logo taNtak -->
+      <a href="#beranda" class="text-2xl lg:text-3xl font-extrabold tracking-tight flex items-center">
+        <span class="text-[#353D45]">ta</span><span class="text-[#FF8A3D]">N</span><span class="text-[#353D45]">tak</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <div class="hidden md:flex items-center gap-8">
+        <ul class="flex items-center gap-8 text-sm font-medium text-[#353D45]">
+          <li><a href="#beranda" class="hover:text-[#A81F1F] transition-colors">Beranda</a></li>
+          <li><a href="#tentang" class="hover:text-[#A81F1F] transition-colors">Tentang kami</a></li>
+          <li><a href="#produk" class="hover:text-[#A81F1F] transition-colors">Produk</a></li>
+          <li><a href="#cara-pesan" class="hover:text-[#A81F1F] transition-colors">Cara beli</a></li>
+        </ul>
+
+        <!-- CTA Button -->
+        <a href="#alamat" class="bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition-all shadow-sm">
+          Lihat Alamat
+        </a>
+      </div>
+
+      <!-- Tombol Hamburger (Mobile) -->
+      <button id="menu-btn" class="md:hidden p-2 rounded-lg text-[#353D45] hover:bg-[#EFE6D8] focus:outline-none" aria-label="Buka Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#FCF6EC] border-b border-[#E8DFD1] px-6 pb-6 pt-2">
+      <ul class="flex flex-col gap-4 text-sm font-medium text-[#353D45]">
+        <li><a href="index.html#beranda" class="block py-1 hover:text-[#A81F1F]">Beranda</a></li>
+        <li><a href="index.html#tentang" class="block py-1 hover:text-[#A81F1F]">Tentang kami</a></li>
+        <li><a href="#produk" class="block py-1 hover:text-[#A81F1F]">Produk</a></li>
+        <li><a href="index.html#cara-pesan" class="block py-1 hover:text-[#A81F1F]">Cara beli</a></li>
+        <li class="pt-2">
+          <a href="#alamat" class="block text-center bg-[#A81F1F] hover:bg-[#8E1818] text-white font-semibold px-5 py-2.5 rounded-lg">
+            Lihat Alamat
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (BERANDA) ==================== -->
+  <section id="beranda" class="max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Kolom Kiri: Teks & Tombol -->
+      <div class="lg:col-span-6 space-y-6">
+        <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[56px] font-bold text-[#A81F1F] leading-[1.15] tracking-tight">
+          Gorengan renyah,<br>
+          teman setiap cerita.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#4A5568] leading-relaxed max-w-lg">
+          Renyahnya gorengan, hangatnya kebersamaan. Temukan teman ngemil favoritmu bersama taNtak.
+        </p>
+
+        <!-- Tombol Aksi -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#alamat" class="bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm sm:text-base font-semibold px-7 py-3 rounded-lg transition-all shadow-sm">
+            Beli sekarang
+          </a>
+          <a href="#produk" class="border border-[#A81F1F] text-[#A81F1F] hover:bg-[#A81F1F] hover:text-white text-sm sm:text-base font-semibold px-7 py-3 rounded-lg transition-all">
+            Lihat katalog
+          </a>
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Foto Produk -->
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden shadow-md bg-[#EFE6D8] aspect-[4/3]">
+          <!-- Ganti src di bawah ini dengan path foto gorengan asli kamu -->
+          <img 
+            src="img/1.jpeg" 
+            alt="Gorengan renyah taNtak" 
+            class="w-full h-full object-cover"
+          >
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== TAGLINE BANNER ==================== -->
+  <section class="bg-[#A81F1F] py-12 lg:py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="font-serif-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-snug">
+        Bikin waktu kumpul lebih seru<br class="hidden sm:block">
+        dengan gorengan favoritmu.
+      </h2>
+    </div>
+  </section>
+
+  <!-- ==================== STATISTIK ==================== -->
+  <section id="tentang-kami" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Kolom Kiri: Teks -->
+      <div class="lg:col-span-5 space-y-4">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Tumbuh bersama<br>
+          pecinta gorengan.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed max-w-md">
+          Dari satu gigitan sampai cerita yang panjang, terima kasih sudah menjadikan taNtak bagian dari waktu kumpulmu.
+        </p>
+      </div>
+
+      <!-- Kolom Kanan: Grid Kartu Statistik 2x2 -->
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+        
+        <!-- Card 1 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl p-6 sm:p-7">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#A81F1F] tracking-tight">1.000+</p>
+          <p class="text-sm text-[#4A5568] mt-2">Penjualan terselesaikan</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl p-6 sm:p-7">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#A81F1F] tracking-tight">5+</p>
+          <p class="text-sm text-[#4A5568] mt-2">Varian menu</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl p-6 sm:p-7">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#A81F1F] tracking-tight">4.9/5</p>
+          <p class="text-sm text-[#4A5568] mt-2">Rating pelanggan</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl p-6 sm:p-7">
+          <p class="text-3xl sm:text-4xl font-extrabold text-[#A81F1F] tracking-tight">4+ tahun</p>
+          <p class="text-sm text-[#4A5568] mt-2">Menemani waktu ngemil</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== MASALAH ==================== -->
+  <section class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Kolom Kiri: Headline & Deskripsi -->
+        <div class="lg:col-span-5 space-y-4">
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+            Mau ngemil gorengan,<br>
+            tapi masih bingung?
+          </h2>
+          <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed max-w-md">
+            Buat santai sendiri atau ramai-ramai, selalu ada pilihan untuk menemani ceritamu.
+          </p>
+        </div>
+
+        <!-- Kolom Kanan: 3 Kartu Masalah -->
+        <div class="lg:col-span-7 space-y-4">
+          
+          <!-- Item 01 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-6 sm:p-7 flex items-start gap-6">
+            <span class="text-lg sm:text-xl font-bold text-[#A81F1F] shrink-0 pt-0.5">01</span>
+            <div class="space-y-1.5">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Bingung pilih gorengan?</h3>
+              <p class="text-sm text-[#4A5568]">Mulai dari pilihan menu yang paling menggugah selera.</p>
+            </div>
+          </div>
+
+          <!-- Item 02 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-6 sm:p-7 flex items-start gap-6">
+            <span class="text-lg sm:text-xl font-bold text-[#A81F1F] shrink-0 pt-0.5">02</span>
+            <div class="space-y-1.5">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Cari rasa yang pas di lidah?</h3>
+              <p class="text-sm text-[#4A5568]">Temukan favoritmu, dari yang gurih sampai yang manis.</p>
+            </div>
+          </div>
+
+          <!-- Item 03 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-6 sm:p-7 flex items-start gap-6">
+            <span class="text-lg sm:text-xl font-bold text-[#A81F1F] shrink-0 pt-0.5">03</span>
+            <div class="space-y-1.5">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Mau beli buat kumpul bareng?</h3>
+              <p class="text-sm text-[#4A5568]">Pilih teman ngemil untuk dinikmati bersama.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TENTANG TANTAK ==================== -->
+  <section id="tentang" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      
+      <!-- Kolom Kiri: Foto Lapak / Gerobak taNtak -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden shadow-md bg-[#EFE6D8] aspect-square">
+          <!-- Ganti src di bawah ini dengan path foto lapak taNtak asli kamu -->
+          <img 
+            src="img/2.jpeg" 
+            alt="Gerobak dan lapak taNtak" 
+            class="w-full h-full object-cover"
+          >
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Teks Cerita & Tombol -->
+      <div class="lg:col-span-7 space-y-5">
+        <p class="text-xs font-bold tracking-[0.15em] text-[#4A5568] uppercase">
+          TENTANG taNtak
+        </p>
+
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Dari dapur taNtak,<br>
+          untuk teman ngemilmu.
+        </h2>
+
+        <div class="space-y-4 text-sm sm:text-base text-[#4A5568] leading-relaxed max-w-xl">
+          <p>
+            Ada cerita sederhana di balik setiap gorengan: waktu santai, obrolan hangat, dan kebersamaan.
+          </p>
+          <p>
+            taNtak hadir sebagai teman ngemil untuk momen-momen kecil yang berarti.
+          </p>
+        </div>
+
+        <div class="pt-2">
+          <a href="#tentang-kami" class="inline-block border border-[#A81F1F] text-[#A81F1F] hover:bg-[#A81F1F] hover:text-white text-sm font-semibold px-7 py-2.5 rounded-lg transition-all">
+            Tentang taNtak
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== KEUNGGULAN ==================== -->
+  <section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-10">
+      
+      <!-- Headline -->
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+        Kenikmatan sederhana di setiap gigitan.
+      </h2>
+
+      <!-- Grid 3 Kartu Keunggulan -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Card 01 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[190px]">
+          <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F]">01</span>
+          <div class="space-y-2 mt-6">
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Dibuat sesuai selera</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed">
+              Pilih gorengan favorit untuk menemani waktu santaimu.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 02 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[190px]">
+          <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F]">02</span>
+          <div class="space-y-2 mt-6">
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Bahan pilihan</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed">
+              Dari dapur taNtak, untuk kenikmatan sederhana.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 03 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 sm:p-8 flex flex-col justify-between min-h-[190px]">
+          <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F]">03</span>
+          <div class="space-y-2 mt-6">
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Teman kumpul</h3>
+            <p class="text-sm text-[#4A5568] leading-relaxed">
+              Karena obrolan seru selalu punya teman ngemil.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== KENAPA MEMILIH KAMI ==================== -->
+  <section class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Kolom Kiri: Headline & Deskripsi -->
+        <div class="lg:col-span-5 space-y-4">
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+            Pesa gorengan,<br>
+            nggak perlu ribet.
+          </h2>
+          <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed max-w-md">
+            Kenali dapur kami, jelajahi menunya, lalu pilih gorengan favoritmu.
+          </p>
+        </div>
+
+        <!-- Kolom Kanan: 3 Poin Alasan -->
+        <div class="lg:col-span-7 divide-y divide-[#DFD0BC]">
+          
+          <!-- Item 01 -->
+          <div class="py-6 first:pt-0 flex items-start gap-6 border-b border-[#DFD0BC] rounded-br-2xl">
+            <span class="text-sm sm:text-base font-bold text-[#A81F1F] shrink-0 pt-0.5">01</span>
+            <div class="space-y-1">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Lingkungan bersih</h3>
+              <p class="text-sm text-[#4A5568]">Kenali lebih dekat suasana dapur taNtak.</p>
+            </div>
+          </div>
+
+          <!-- Item 02 -->
+          <div class="py-6 flex items-start gap-6 border-b border-[#DFD0BC] rounded-br-2xl">
+            <span class="text-sm sm:text-base font-bold text-[#A81F1F] shrink-0 pt-0.5">02</span>
+            <div class="space-y-1">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Harga merakyat</h3>
+              <p class="text-sm text-[#4A5568]">Kenikmatan sederhana untuk dinikmati bersama.</p>
+            </div>
+          </div>
+
+          <!-- Item 03 -->
+          <div class="py-6 last:pb-0 flex items-start gap-6 border-b border-[#DFD0BC] rounded-br-2xl">
+            <span class="text-sm sm:text-base font-bold text-[#A81F1F] shrink-0 pt-0.5">03</span>
+            <div class="space-y-1">
+              <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Penjual yang ramah</h3>
+              <p class="text-sm text-[#4A5568]">Mampir, kenalan, dan temukan teman ngemilmu.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUK ==================== -->
+  <section id="produk" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-12">
+      
+      <!-- Header Section -->
+      <div class="space-y-3 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Pilih gorengan buat teman harimu.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed">
+          Dari yang gurih sampai yang manis, temukan pilihan yang bikin ingin satu lagi.
+        </p>
+      </div>
+
+      <!-- Grid 2 Kolom -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Kolom Kiri: Produk Utama (Pangsit) -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[16/10]">
+            <!-- Ganti src dengan foto pangsit asli kamu -->
+            <img 
+              src="img/13.jpg" 
+              alt="Pangsit taNtak" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          
+          <div class="space-y-2">
+            <h3 class="text-xl sm:text-2xl font-bold text-[#2D3748]">Pilihan gorengan</h3>
+            <p class="text-sm text-[#4A5568]">Sepiring kebersamaan, untuk setiap suasana.</p>
+          </div>
+
+          <div class="pt-1">
+            <a href="produk.html" class="inline-block bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-7 py-3 rounded-lg transition-all shadow-sm">
+  Lihat pilihan
+</a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: 2 Pilihan Lainnya -->
+        <div class="lg:col-span-6 space-y-8">
+          
+          <!-- Item 1: Jelajahi menu -->
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+            <div class="w-full sm:w-70 shrink-0 rounded-xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[4/3]">
+              <!-- Ganti src dengan foto gorengan gurih -->
+              <img 
+                src="img/4.jpeg" 
+                alt="Gorengan gurih taNtak" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Jelajahi menu</h3>
+              <p class="text-sm text-[#4A5568]">Temukan gorengan gurih favoritmu.</p>
+              <a href="produk.html" class="inline-block bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-7 py-3 rounded-lg transition-all shadow-sm">
+  Lihat pilihan
+</a>
+            </div>
+          </div>
+
+          <!-- Item 2: Pilihan lainnya -->
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+            <div class="w-full sm:w-70 shrink-0 rounded-xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[4/3]">
+              <!-- Ganti src dengan foto gorengan manis / lainnya -->
+              <img 
+                src="img/5.jpeg" 
+                alt="Pilihan gorengan lainnya taNtak" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <div class="space-y-2">
+              <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Pilihan lainnya</h3>
+              <p class="text-sm text-[#4A5568]">Ada yang manis untuk melengkapi harimu.</p>
+              <a href="produk.html" class="inline-block bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-7 py-3 rounded-lg transition-all shadow-sm">
+  Lihat pilihan
+</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== E-KATALOG ==================== -->
+<section id="katalog-lengkap" class="bg-[#A81F1F] py-16 lg:py-24">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <!-- Kolom Kiri: Teks & Tombol -->
+      <div class="lg:col-span-6 space-y-5">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-white leading-tight">
+          Cari teman ngemilmu<br>
+          di katalog taNtak.
+        </h2>
+
+        <p class="text-sm sm:text-base text-[#FDE8E8] leading-relaxed max-w-lg">
+          Jelajahi pilihan gorengan dan tentukan favoritmu untuk waktu santai berikutnya.
+        </p>
+
+        <div class="pt-3 flex flex-wrap items-center" style="gap: 16px;">
+          <!-- Tombol Utama: Unduh PDF -->
+          <a
+            href="e-katalog.pdf"
+            download="E-Katalog-taNtak.pdf"
+            class="inline-flex items-center justify-center gap-2 bg-[#FF8A3D] hover:bg-[#F57A29] text-[#2D3748] text-sm font-bold px-6 py-3 rounded-lg transition-all shadow-sm"
+          >
+            <span>Unduh e-katalog</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+
+          <!-- Tombol Sekunder: Lihat PDF di Tab Baru -->
+          <a
+            href="e-katalog.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 border border-[#FCF6EC] text-[#FCF6EC] hover:bg-[#FCF6EC] hover:text-[#2D3748] text-sm font-bold px-6 py-3 rounded-lg transition-all"
+          >
+            <span>Lihat e-katalog</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Foto Produk -->
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden shadow-md bg-[#8E1818] aspect-[16/10]">
+          <img
+            src="img/6.jpeg"
+            alt="Katalog gorengan taNtak"
+            class="w-full h-full object-cover"
+          >
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ==================== ALUR KERJA ==================== -->
+  <section id="cara-pesan" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-12">
+      
+      <!-- Header Section -->
+      <div class="space-y-3 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Dari pilihan menu sampai siap dinikmati.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed">
+          Kenali perjalanan pembelianmu, dari memilih menu hingga saatnya menikmati.
+        </p>
+      </div>
+
+      <!-- Grid 4 Langkah -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Langkah 01 -->
+        <div class="border-t border-x border-[#EFE6D8] rounded-t-2xl pt-7 px-5 pb-4 space-y-3">
+          <span class="font-serif-display text-2xl font-bold text-[#A81F1F] block">01</span>
+          <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Pilih menu</h3>
+          <p class="text-sm text-[#4A5568] leading-relaxed">
+            Temukan pilihan gorengan favoritmu.
+          </p>
+        </div>
+
+        <!-- Langkah 02 -->
+        <div class="border-t border-x border-[#EFE6D8] rounded-t-2xl pt-7 px-5 pb-4 space-y-3">
+          <span class="font-serif-display text-2xl font-bold text-[#A81F1F] block">02</span>
+          <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Konfirmasi Pembelian</h3>
+          <p class="text-sm text-[#4A5568] leading-relaxed">
+            Pastikan kembali pilihan dan jumlahnya.
+          </p>
+        </div>
+
+        <!-- Langkah 03 -->
+        <div class="border-t border-x border-[#EFE6D8] rounded-t-2xl pt-7 px-5 pb-4 space-y-3">
+          <span class="font-serif-display text-2xl font-bold text-[#A81F1F] block">03</span>
+          <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Siapkan gorengan</h3>
+          <p class="text-sm text-[#4A5568] leading-relaxed">
+            Dari dapur menuju waktu ngemilmu.
+          </p>
+        </div>
+
+        <!-- Langkah 04 -->
+        <div class="border-t border-x border-[#EFE6D8] rounded-t-2xl pt-7 px-5 pb-4 space-y-3">
+          <span class="font-serif-display text-2xl font-bold text-[#A81F1F] block">04</span>
+          <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Terima pembelian</h3>
+          <p class="text-sm text-[#4A5568] leading-relaxed">
+            Saatnya menikmati bersama.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CARA BELI ==================== -->
+  <section class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Kolom Kiri: Headline, Deskripsi & Tombol -->
+        <div class="lg:col-span-5 space-y-5">
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+            Tiga langkah.<br>
+            Saatnya ngemil.
+          </h2>
+
+          <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed max-w-md">
+            Mampir ke dapur taNtak dan temukan pilihan gorengan untuk harimu.
+          </p>
+
+          <div class="pt-2">
+            <a href="#alamat" class="inline-block bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-7 py-3 rounded-lg transition-all shadow-sm">
+              Beli sekarang
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: 3 Langkah Datang Langsung -->
+        <div class="lg:col-span-7 space-y-4">
+          
+          <!-- Langkah 01 -->
+          <div class="border border-[#DFD0BC] rounded-2xl px-7 py-6 flex items-center gap-6">
+            <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F] shrink-0">01</span>
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Datang ke lokasi dapur taNtak</h3>
+          </div>
+
+          <!-- Langkah 02 -->
+          <div class="border border-[#DFD0BC] rounded-2xl px-7 py-6 flex items-center gap-6">
+            <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F] shrink-0">02</span>
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Pilih menu yang diinginkan</h3>
+          </div>
+
+          <!-- Langkah 03 -->
+          <div class="border border-[#DFD0BC] rounded-2xl px-7 py-6 flex items-center gap-6">
+            <span class="font-serif-display text-xl sm:text-2xl font-bold text-[#A81F1F] shrink-0">03</span>
+            <h3 class="text-base sm:text-lg font-bold text-[#2D3748]">Terima & nikmati</h3>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTOFOLIO / MOMEN ==================== -->
+  <section class="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20">
+    <div class="space-y-10">
+      
+      <!-- Header Section -->
+      <div class="space-y-3 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Gorengan dan cerita di sekitarnya.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568] leading-relaxed">
+          Dari sepiring gorengan, lahir obrolan dan kebersamaan yang hangat.
+        </p>
+      </div>
+
+      <!-- Grid Asimetris (Ukuran Foto Lebih Kompak) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Kolom Kiri: Foto Utama + Tombol -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] h-94 sm:h-92">
+            <!-- Ganti src dengan foto momen gorengan asli kamu -->
+            <img 
+              src="img/15.jpeg" 
+              alt="Teman waktu santai taNtak" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          
+          <h3 class="text-lg font-bold text-[#2D3748]">Teman waktu santai</h3>
+
+          <div class="pt-1">
+            <a href="#galeri-lain" class="inline-flex items-center gap-2 border border-[#A81F1F] text-[#A81F1F] hover:bg-[#A81F1F] hover:text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition-all">
+              Lihat momen lain <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: 2 Foto Bertumpuk -->
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
+          
+          <!-- Item 1 -->
+          <div class="space-y-2.5">
+            <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] h-40 sm:h-60">
+              <!-- Ganti src dengan foto momen kumpul -->
+              <img 
+                src="img/1.jpeg" 
+                alt="Teman kumpul bareng taNtak" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <h3 class="text-base font-bold text-[#2D3748]">Teman kumpul bareng</h3>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="space-y-2.5">
+            <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] h-40 sm:h-60">
+              <!-- Ganti src dengan foto momen berbagi cerita -->
+              <img 
+                src="img/6.jpeg" 
+                alt="Teman berbagi cerita taNtak" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <h3 class="text-base font-bold text-[#2D3748]">Teman berbagi cerita</h3>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONI ==================== -->
+  <section class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-12">
+      
+      <!-- Header Section -->
+      <div class="text-center space-y-3 max-w-2xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Kata mereka tentang taNtak
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568]">
+          Setiap cerita pelanggan berarti untuk kami.
+        </p>
+      </div>
+
+      <!-- Grid 3 Kartu Testimoni -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Testimoni 1 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center gap-2 text-base font-bold text-[#1A202C]">
+              <span class="tracking-wider">★★★★★</span>
+              <span>5 / 5</span>
+            </div>
+            <p class="text-sm text-[#353D45] leading-relaxed">
+              “plis kalian harus coba pangsitnyaa, 500 an tapi enak poll ada isiannya, bukan yg isian hikmah doang. ada otak otak, risoles, sama lumpia jugaaa.”
+            </p>
+          </div>
+          <p class="text-sm font-bold text-[#1A202C]">Kompas Kecil</p>
+        </div>
+
+        <!-- Testimoni 2 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center gap-2 text-base font-bold text-[#1A202C]">
+              <span class="tracking-wider">★★★★★</span>
+              <span>5 / 5</span>
+            </div>
+            <p class="text-sm text-[#353D45] leading-relaxed">
+              “Otak2 sama pangsit nya enduullsss bangetttt😍.”
+            </p>
+          </div>
+          <p class="text-sm font-bold text-[#1A202C]">Arlika Endah</p>
+        </div>
+
+        <!-- Testimoni 3 -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center gap-2 text-base font-bold text-[#1A202C]">
+              <span class="tracking-wider">★★★★★</span>
+              <span>5 / 5</span>
+            </div>
+            <p class="text-sm text-[#353D45] leading-relaxed">
+              “Street food yang jualan otak-otak, tahu, pangsit, pisang coklat, dan keju goreng Rasa enak harga 500-1000 rupiah Minyak bersih rasa mantap.”
+            </p>
+          </div>
+          <p class="text-sm font-bold text-[#1A202C]">Firdaus Tejo Rahardani</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== TIM ==================== -->
+  <section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-12">
+      
+      <!-- Header Section -->
+      <div class="space-y-3 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Orang-orang di balik dapur taNtak.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568]">
+          Kenalan dengan orang-orang yang menemani perjalanan taNtak.
+        </p>
+      </div>
+
+      <!-- Grid 2 Anggota Tim -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12">
+        
+        <!-- Tim 1: Inisial I -->
+        <div class="flex flex-col sm:flex-row items-start gap-6">
+          <div class="w-44 h-44 sm:w-52 sm:h-52 shrink-0 rounded-2xl bg-[#A81F1F] flex items-center justify-center shadow-sm">
+            <span class="font-serif-display text-6xl sm:text-7xl font-bold text-[#FCF6EC]">I</span>
+          </div>
+          <div class="space-y-3 pt-1">
+            <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Nama</h3>
+            <p class="text-sm font-medium text-[#4A5568]">Tim dapur</p>
+            <p class="text-sm text-[#4A5568] leading-relaxed">
+              Di balik setiap sajian taNtak.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tim 2: Inisial R -->
+        <div class="flex flex-col sm:flex-row items-start gap-6">
+          <div class="w-44 h-44 sm:w-52 sm:h-52 shrink-0 rounded-2xl bg-[#FF8A3D] flex items-center justify-center shadow-sm">
+            <span class="font-serif-display text-6xl sm:text-7xl font-bold text-[#A81F1F]">R</span>
+          </div>
+          <div class="space-y-3 pt-1">
+            <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Nama</h3>
+            <p class="text-sm font-medium text-[#4A5568]">Tim layanan</p>
+            <p class="text-sm text-[#4A5568] leading-relaxed">
+              Teman ngobrol dan pilih menu.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+<section id="faq" class="max-w-5xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+  <div class="space-y-12">
+    
+    <!-- Header Section -->
+    <div class="text-center space-y-2">
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F]">
+        FAQ
+      </h2>
+      <p class="text-sm sm:text-base text-[#4A5568]">
+        Yang ingin kamu tahu sebelum mampir.
+      </p>
+    </div>
+
+    <!-- Daftar Accordion FAQ -->
+    <div id="faq-list" class="space-y-4">
+      
+      <!-- FAQ 1 (Aktif Default saat Web Dibuka) -->
+      <div class="faq-item bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="true">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Kapan sebaiknya beli gorengan?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">−</span>
+        </button>
+        <div class="faq-content px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Cek jam operasional dapur sebelum berkunjung. Lapak taNtak buka pukul 09.00 – 15.00 WIB.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="false">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Bagaimana gorengan disiapkan?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Gorengan disiapkan langsung di dapur taNtak dengan bahan pilihan dan minyak bersih agar tetap renyah dan hangat saat dinikmati.
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="false">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Bisa pilih campuran gorengan?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Bisa banget! Kamu bebas mencampur berbagai varian gorengan sesuai selera selama stok di lapak masih tersedia.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="false">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Apakah boleh pesan online?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Untuk saat ini pembelian dilakukan langsung di lokasi dapur/lapak taNtak agar kualitas dan kehangatan gorengan tetap terjaga.
+        </div>
+      </div>
+
+      <!-- FAQ Tambahan (Di-hide awalnya, muncul saat klik "Lebih Banyak") -->
+      <div class="faq-item faq-extra hidden bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="false">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Di mana lokasi lapak taNtak?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Lapak taNtak berada di area Tunggul Sari, Lawean, Surakarta. Kamu bisa cek peta lokasi sebelum mampir.
+        </div>
+      </div>
+
+      <div class="faq-item faq-extra hidden bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl overflow-hidden">
+        <button type="button" class="faq-btn w-full px-6 py-5 flex items-center justify-between text-left gap-4 cursor-pointer" aria-expanded="false">
+          <span class="text-base sm:text-lg font-bold text-[#2D3748]">Berapa kisaran harga gorengannya?</span>
+          <span class="faq-icon text-xl font-semibold text-[#A81F1F] shrink-0 leading-none">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 pt-0 text-sm text-[#4A5568] leading-relaxed">
+          Harga gorengan mulai dari IDR 500 sampai IDR 2.500 per pcs sesuai varian yang kamu pilih.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tombol Lebih Banyak / Lebih Sedikit -->
+    <div class="text-center pt-2">
+      <button type="button" id="faq-toggle-more" aria-expanded="false" class="inline-block bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-8 py-3 rounded-lg transition-all shadow-sm cursor-pointer">
+        Lebih Banyak
+      </button>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ==================== BLOG ==================== -->
+  <section id="blog" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-12">
+      
+      <!-- Header Section -->
+      <div class="space-y-2 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Cerita dan tips buat pecinta gorengan.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568]">
+          Inspirasi sederhana untuk membuat waktu ngemil makin menyenangkan.
+        </p>
+      </div>
+
+      <!-- Grid Artikel -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Kolom Kiri: Artikel Utama -->
+        <article class="lg:col-span-6 space-y-4">
+          <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[16/10]">
+            <!-- Ganti src dengan foto artikel utama -->
+            <img 
+              src="img/4.jpeg" 
+              alt="Tips pilih gorengan buat kumpul" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          
+          <div class="space-y-2 pt-1">
+            <h3 class="text-xl sm:text-2xl font-bold text-[#2D3748]">Tips pilih gorengan buat kumpul</h3>
+            <p class="text-sm text-[#4A5568]">Pilihan yang pas untuk dinikmati ramai-ramai.</p>
+          </div>
+
+          <div class="pt-1">
+            <a href="#artikel-1" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2D3748] hover:text-[#A81F1F] transition-colors">
+              Baca artikel <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kolom Kanan: 2 Artikel Ringkas -->
+        <div class="lg:col-span-6 space-y-7">
+          
+          <!-- Artikel 2 -->
+          <article class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-full sm:w-44 shrink-0 rounded-xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[4/3]">
+              <!-- Ganti src dengan foto tips menyimpan gorengan -->
+              <img 
+                src="img/6.jpeg" 
+                alt="Tips menyimpan gorengan tetap nikmat" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-[#2D3748] leading-snug">Tips menyimpan gorengan tetap nikmat</h3>
+              <p class="text-sm text-[#4A5568]">Kenali cara menjaga kenikmatan camilanmu.</p>
+              <a href="#artikel-2" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2D3748] hover:text-[#A81F1F] transition-colors pt-0.5">
+                Baca artikel <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Artikel 3 -->
+          <article class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="w-full sm:w-44 shrink-0 rounded-xl overflow-hidden shadow-sm bg-[#EFE6D8] aspect-[4/3]">
+              <!-- Ganti src dengan foto ide teman ngemil -->
+              <img 
+                src="img/7.jpeg" 
+                alt="Ide teman ngemil bareng" 
+                class="w-full h-full object-cover"
+              >
+            </div>
+            <div class="space-y-2">
+              <h3 class="text-lg font-bold text-[#2D3748] leading-snug">Ide teman ngemil bareng</h3>
+              <p class="text-sm text-[#4A5568]">Dari teh hangat sampai obrolan panjang.</p>
+              <a href="#artikel-3" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2D3748] hover:text-[#A81F1F] transition-colors pt-0.5">
+                Baca artikel <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== GALERI ==================== -->
+  <section id="galeri" class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-10">
+      
+      <!-- Headline -->
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+        Intip keseruan di dapur taNtak.
+      </h2>
+
+      <!-- Grid Kolase 4 Foto -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+        
+        <!-- Kolom Kiri: Foto Besar -->
+        <div class="md:col-span-5">
+          <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] h-72 sm:h-80 md:h-100">
+            <!-- Ganti src dengan foto wajan / dapur taNtak -->
+            <img 
+              src="img/8.jpeg" 
+              alt="Suasana penggorengan di dapur taNtak" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+        </div>
+
+        <!-- Kolom Tengah: 2 Foto Bertumpuk (Pakai Grid 2 Baris + Gap) -->
+        <div class="md:col-span-4 grid grid-rows-2 gap-5 h-[360px] md:h-auto">
+          <div class="relative rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] min-h-0">
+            <img 
+              src="img/9.jpeg" 
+              alt="Persiapan bahan gorengan taNtak" 
+              class="w-full h-full object-cover md:absolute md:inset-0"
+            >
+          </div>
+          <div class="relative rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] min-h-0">
+            <img 
+              src="img/10.jpeg" 
+              alt="Proses meniriskan gorengan taNtak" 
+              class="w-full h-full object-cover md:absolute md:inset-0"
+            >
+          </div>
+        </div>
+        
+        <!-- Kolom Kanan: Foto Potret Tinggi -->
+        <div class="md:col-span-3">
+          <div class="rounded-2xl overflow-hidden shadow-sm bg-[#EFE6D8] h-72 sm:h-80 md:h-100">
+            <!-- Ganti src dengan foto interaksi pembeli & penjual -->
+            <img 
+              src="img/11.jpeg" 
+              alt="Pembeli mampir langsung ke lapak taNtak" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tombol Lihat Galeri Lainnya -->
+      <div class="pt-1">
+        <a href="#galeri-lengkap" class="inline-flex items-center gap-2 border border-[#A81F1F] text-[#A81F1F] hover:bg-[#A81F1F] hover:text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition-all">
+          Lihat galeri lainnya <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== ALAMAT & JAM OPERASIONAL ==================== -->
+  <section id="alamat" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-10">
+      
+      <!-- Headline -->
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+        Mampir dan kenalan dengan taNtak.
+      </h2>
+
+      <!-- Grid 2 Kartu -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Kartu 1: Lokasi -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 sm:p-8 space-y-4">
+          <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Dapur gorengan taNtak</h3>
+          <div class="space-y-2 text-sm text-[#4A5568]">  
+            <p>Tantak, CQQJ+79J, Sogaten, RT.01/RW.15, Pajang, Laweyan, Surakarta</p>
+            <p>Pastikan lokasi sebelum berkunjung.</p>
+          </div>
+        </div>
+
+        <!-- Kartu 2: Jam Operasional -->
+        <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-2xl p-7 sm:p-8 space-y-4">
+          <h3 class="text-lg sm:text-xl font-bold text-[#2D3748]">Jam operasional taNtak</h3>
+          <div class="space-y-2 text-sm text-[#4A5568]">
+            <p>Buka pada jam: 09.00 - 15.00 WIB</p>
+            <p>Hubungi taNtak untuk informasi kunjungan.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== MAPS / LOKASI ==================== -->
+  <section id="peta-lokasi" class="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
+    <div class="space-y-8">
+      
+      <!-- Headline -->
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+        Cari jalan ke taNtak.
+      </h2>
+
+      <!-- Kotak Peta -->
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD1] bg-[#EAE3D5] h-72 sm:h-96 relative">
+        <!-- Ganti src iframe dengan link embed Google Maps lokasi taNtak (sekitar Jl. Bendo / Tunggul Sari, Lawean, Surakarta) -->
+        <iframe 
+          title="Peta lokasi dapur gorengan taNtak"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.1234567890123!2d110.83123456789012!3d-7.567890123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a1234567890ab%3A0x1234567890abcdef!2sTantak%20Gorengan%20Surakarta!5e0!3m2!1sid!2sid!4v1234567890123"
+          class="w-full h-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Tombol Buka Google Maps -->
+      <div class="pt-1">
+        <!-- Ganti href dengan link Google Maps lokasi asli taNtak -->
+        <a 
+          href="https://maps.google.com/?q=Tantak,+Sogaten,+Laweyan,+Surakarta" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="inline-flex items-center gap-1.5 border border-[#A81F1F] text-[#A81F1F] hover:bg-[#A81F1F] hover:text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition-all"
+        >
+          <span>Buka Google Maps</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== SUMBER ASET & KREDIT FOTO ==================== -->
+  <section class="bg-[#F4E8D6] py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-10">
+      
+      <!-- Header Section -->
+      <div class="space-y-3 max-w-2xl">
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#A81F1F] leading-tight">
+          Sumber aset dan kredit foto.
+        </h2>
+        <p class="text-sm sm:text-base text-[#4A5568]">
+          Transparansi sumber visual yang digunakan pada rancangan ini.
+        </p>
+      </div>
+
+      <!-- Tabel Aset (Responsif) -->
+      <div class="overflow-x-auto">
+        <div class="min-w-[640px] space-y-2">
+          
+          <!-- Header Tabel -->
+          <div class="bg-[#A81F1F] text-white rounded-xl px-6 py-4 grid grid-cols-12 gap-4 text-sm font-bold">
+            <div class="col-span-4">Aset</div>
+            <div class="col-span-4">Pemilik / sumber</div>
+            <div class="col-span-4">Lisensi & izin</div>
+          </div>
+
+          <!-- Baris 1 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl px-6 py-4 grid grid-cols-12 gap-4 text-sm text-[#353D45] items-center">
+            <div class="col-span-4 font-medium">Fotografi gorengan & dapur</div>
+            <div class="col-span-4">Visual konsep langsung dari dapur</div>
+            <div class="col-span-4">Untuk kebutuhan rancangan</div>
+          </div>
+
+          <!-- Baris 2 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl px-6 py-4 grid grid-cols-12 gap-4 text-sm text-[#353D45] items-center">
+            <div class="col-span-4 font-medium">Ikon & elemen grafis</div>
+            <div class="col-span-4">Elemen tipografi dan bentuk dasar</div>
+            <div class="col-span-4">Dibuat untuk rancangan ini</div>
+          </div>
+
+          <!-- Baris 3 -->
+          <div class="bg-[#FFFDF9] border border-[#E8DFD1] rounded-xl px-6 py-4 grid grid-cols-12 gap-4 text-sm text-[#353D45] items-center">
+            <div class="col-span-4 font-medium">Kredit fotografi khusus</div>
+            <div class="col-span-4">Foto asli sudah di tambahkan ke web</div>
+            <div class="col-span-4">Perlu persetujuan pemilik</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#A81F1F] text-white pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <!-- Grid Utama Footer -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 pb-14">
+        
+        <!-- Kolom Kiri: Brand & Deskripsi -->
+        <div class="md:col-span-5 space-y-5">
+          <a href="index.html#beranda" class="inline-block text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+            <span class="text-[#353D45]">ta</span><span class="text-[#FF8A3D]">N</span><span class="text-[#353D45]">tak</span>
+          </a>
+          <p class="text-xs font-bold uppercase tracking-wider text-white/95">
+            GORENGAN RENYAH, TEMAN SETIAP CERITA
+          </p>
+          <p class="text-sm text-[#FDE8E8] leading-relaxed max-w-sm">
+            Teman ngemil untuk waktu santai, obrolan panjang, dan momen kumpul yang berarti.
+          </p>
+        </div>
+
+        <!-- Kolom Kanan: 3 Kolom Link -->
+        <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+          
+          <!-- Jelajahi -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Jelajahi</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="#tentang" class="hover:text-white transition-colors">Tentang kami</a></li>
+              <li><a href="#produk" class="hover:text-white transition-colors">Menu gorengan</a></li>
+              <li><a href="#katalog" class="hover:text-white transition-colors">Katalog</a></li>
+              <li><a href="#momen" class="hover:text-white transition-colors">Momen ngemil</a></li>
+            </ul>
+          </div>
+
+          <!-- Bantuan -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Bantuan</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="#cara-beli" class="hover:text-white transition-colors">Cara beli</a></li>
+              <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+              <li><a href="#peta-lokasi" class="hover:text-white transition-colors">Lokasi</a></li>
+            </ul>
+          </div>
+
+          <!-- Informasi -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Informasi</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="#tim" class="hover:text-white transition-colors">Karier</a></li>
+              <li><a href="#blog" class="hover:text-white transition-colors">Blog</a></li>
+              <li><a href="#galeri" class="hover:text-white transition-colors">Galeri</a></li>
+              <li><a href="#privasi" class="hover:text-white transition-colors">Kebijakan privasi</a></li>
+              <li><a href="#aset" class="hover:text-white transition-colors">Kredit aset</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Garis Pemisah & Copyright -->
+      <div class="border-t border-white/25 pt-7">
+        <p class="text-xs sm:text-sm text-[#FDE8E8]">
+          &copy; 2026 taNtak. Hak cipta dilindungi undang-undang.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Tutup menu mobile otomatis saat link diklik
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    (() => {
+  const faqList = document.getElementById('faq-list');
+  const toggleMoreBtn = document.getElementById('faq-toggle-more');
+  if (!faqList || !toggleMoreBtn) return;
+
+  const extraItems = faqList.querySelectorAll('.faq-extra');
+  let isExpandedAll = false;
+
+  function setFaqState(item, open) {
+    const btn = item.querySelector('.faq-btn');
+    const content = item.querySelector('.faq-content');
+    const icon = item.querySelector('.faq-icon');
+    if (!btn || !content || !icon) return;
+
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    content.classList.toggle('hidden', !open);
+    icon.textContent = open ? '−' : '+';
+  }
+
+  function resetToFirstActive() {
+    const allItems = faqList.querySelectorAll('.faq-item');
+    allItems.forEach((item, index) => {
+      setFaqState(item, index === 0);
+    });
+  }
+
+  // Pastikan setiap kali web dimuat, pertanyaan paling atas yang aktif
+  resetToFirstActive();
+
+  // Event klik accordion (single open)
+  faqList.addEventListener('click', (e) => {
+    const btn = e.target.closest('.faq-btn');
+    if (!btn) return;
+
+    const currentItem = btn.closest('.faq-item');
+    if (!currentItem) return;
+
+    const isCurrentlyOpen = btn.getAttribute('aria-expanded') === 'true';
+
+    // Tutup semua item terlebih dahulu
+    faqList.querySelectorAll('.faq-item').forEach((item) => {
+      setFaqState(item, false);
+    });
+
+    // Jika sebelumnya tertutup, buka item yang diklik
+    if (!isCurrentlyOpen) {
+      setFaqState(currentItem, true);
+    }
+  });
+
+  // Event klik tombol Lebih Banyak / Lebih Sedikit
+  toggleMoreBtn.addEventListener('click', () => {
+    isExpandedAll = !isExpandedAll;
+
+    extraItems.forEach((item) => {
+      item.classList.toggle('hidden', !isExpandedAll);
+      if (!isExpandedAll) {
+        setFaqState(item, false);
+      }
+    });
+
+    toggleMoreBtn.textContent = isExpandedAll ? 'Lebih Sedikit' : 'Lebih Banyak';
+    toggleMoreBtn.setAttribute('aria-expanded', isExpandedAll ? 'true' : 'false');
+  });
+})(); 
+  </script>
+
+</body>
+</html>

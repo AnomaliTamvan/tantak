@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - taNtak</title>
+  
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="./src/output.css">
+  
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FCF6EC;
+      color: #2D3748;
+      margin: 0;
+    }
+    .font-serif-display {
+      font-family: 'Playfair Display', serif;
+    }
+    .produk-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px 24px;
+    }
+    .produk-card {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .produk-card {
+        width: calc(50% - 12px);
+      }
+    }
+    @media (min-width: 1024px) {
+      .produk-card {
+        width: calc(25% - 18px);
+      }
+    }
+    .produk-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: #EFE6D8;
+    }
+    .produk-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body class="bg-[#FCF6EC] min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 bg-[#FCF6EC]/95 backdrop-blur-sm border-b border-[#E8DFD1]">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Logo taNtak -->
+      <a href="index.html#beranda" class="text-2xl lg:text-3xl font-extrabold tracking-tight flex items-center">
+        <span class="text-[#353D45]">ta</span><span class="text-[#FF8A3D]">N</span><span class="text-[#353D45]">tak</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <div class="hidden md:flex items-center gap-8">
+        <ul class="flex items-center gap-8 text-sm font-medium text-[#353D45]">
+          <li><a href="index.html" class="hover:text-[#A81F1F] transition-colors">Beranda</a></li>
+          <li><a href="index.html#tentang-kami" class="hover:text-[#A81F1F] transition-colors">Tentang kami</a></li>
+          <li><a href="#produk" class="hover:text-[#A81F1F] transition-colors">Produk</a></li>
+          <li><a href="index.html#cara-pesan" class="hover:text-[#A81F1F] transition-colors">Cara beli</a></li>
+        </ul>
+
+        <!-- CTA Button -->
+        <a href="#alamat" class="bg-[#A81F1F] hover:bg-[#8E1818] text-white text-sm font-semibold px-6 py-2.5 rounded-lg transition-all shadow-sm">
+          Lihat Alamat
+        </a>
+      </div>
+
+      <!-- Tombol Hamburger (Mobile) -->
+      <button id="menu-btn" class="md:hidden p-2 rounded-lg text-[#353D45] hover:bg-[#EFE6D8] focus:outline-none" aria-label="Buka Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#FCF6EC] border-b border-[#E8DFD1] px-6 pb-6 pt-2">
+      <ul class="flex flex-col gap-4 text-sm font-medium text-[#353D45]">
+        <li><a href="index.html#beranda" class="block py-1 hover:text-[#A81F1F]">Beranda</a></li>
+        <li><a href="index.html#tentang-kami" class="block py-1 hover:text-[#A81F1F]">Tentang kami</a></li>
+        <li><a href="#produk" class="block py-1 hover:text-[#A81F1F]">Produk</a></li>
+        <li><a href="index.html#cara-pesan" class="block py-1 hover:text-[#A81F1F]">Cara beli</a></li>
+        <li class="pt-2">
+          <a href="#alamat" class="block text-center bg-[#A81F1F] hover:bg-[#8E1818] text-white font-semibold px-5 py-2.5 rounded-lg">
+            Lihat Alamat
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==================== BANNER MERAH PRODUK ==================== -->
+  <section class="bg-[#A81F1F] text-white py-14 sm:py-16 rounded-b-[2rem] shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 text-center">
+      <h1 class="font-serif-display text-4xl sm:text-5xl font-bold tracking-tight">
+        Produk
+      </h1>
+    </div>
+  </section>
+
+  <main style="max-width: 1230px; margin: 0 auto; padding: 48px 24px 64px; width: 100%; box-sizing: border-box;">
+    
+    <!-- Header Section -->
+    <div style="margin-bottom: 36px; max-width: 620px;">
+      <h2 class="font-serif-display" style="font-size: 38px; font-weight: 700; color: #A81F1F; line-height: 1.25; margin: 0 0 8px;">
+        Pilih gorengan buat teman harimu.
+      </h2>
+      <p style="font-size: 16px; color: #4A5568; margin: 0;">
+        Dari yang gurih sampai yang manis, temukan pilihan yang bikin ingin satu lagi.
+      </p>
+    </div>
+
+    <!-- Grid Produk (4 di atas, 3 di tengah bawah) -->
+    <div class="produk-grid">
+      
+      <!-- 1. Pangsit -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/1.jpeg" alt="Pangsit">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Pangsit</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 500</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 2. Tahu Crispy -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/3e9f5e0025f64d902f9ab8267b3c7c3f.jpg" alt="Tahu Crispy">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Tahu Crispy</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 500</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 3. Otak Otak Crispy -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/6.jpeg" alt="Otak Otak Crispy">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Otak Otak Crispy</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 1.000</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 4. Pisang Coklat -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/7.jpeg" alt="Pisang Coklat">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Pisang Coklat</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 1.000</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 5. Cheese Roll -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/3cf1fb9236acbc5e36b323d9596ed15f.jpg" alt="Cheese Roll">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Cheese Roll</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 1.000</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 6. Lumpia -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/5.jpeg" alt="Lumpia">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Lumpia</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 2.500</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+      <!-- 7. Risol -->
+      <article class="produk-card">
+        <div class="produk-thumb">
+          <img src="img/4.jpeg" alt="Risol">
+        </div>
+        <div>
+          <h3 style="font-size: 14px; font-weight: 700; color: #2D3748; margin: 0 0 2px;">Risol</h3>
+          <p style="font-size: 12px; font-weight: 600; color: #4A5568; margin: 0;">IDR 2.500</p>
+        </div>
+        <a href="index.html#alamat" style="display: block; text-align: center; border: 1px solid #A81F1F; color: #A81F1F; font-size: 12px; font-weight: 600; padding: 8px 12px; border-radius: 8px; text-decoration: none;">
+          Beli Sekarang
+        </a>
+      </article>
+
+    </div>
+
+  </main>
+
+   <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#A81F1F] text-white pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      
+      <!-- Grid Utama Footer -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 pb-14">
+        
+        <!-- Kolom Kiri: Brand & Deskripsi -->
+        <div class="md:col-span-5 space-y-5">
+          <a href="index.html#beranda" class="inline-block text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+           <span class="text-[#353D45]">ta</span><span class="text-[#FF8A3D]">N</span><span class="text-[#353D45]">tak</span>
+          </a>
+          <p class="text-xs font-bold uppercase tracking-wider text-white/95">
+            GORENGAN RENYAH, TEMAN SETIAP CERITA
+          </p>
+          <p class="text-sm text-[#FDE8E8] leading-relaxed max-w-sm">
+            Teman ngemil untuk waktu santai, obrolan panjang, dan momen kumpul yang berarti.
+          </p>
+        </div>
+
+        <!-- Kolom Kanan: 3 Kolom Link -->
+        <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+          
+          <!-- Jelajahi -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Jelajahi</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="index.html#tentang" class="hover:text-white transition-colors">Tentang kami</a></li>
+              <li><a href="#produk" class="hover:text-white transition-colors">Menu gorengan</a></li>
+              <li><a href="index.html#katalog" class="hover:text-white transition-colors">Katalog</a></li>
+              <li><a href="index.html   #momen" class="hover:text-white transition-colors">Momen ngemil</a></li>
+            </ul>
+          </div>
+
+          <!-- Bantuan -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Bantuan</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="index.html#cara-beli" class="hover:text-white transition-colors">Cara beli</a></li>
+              <li><a href="index.html#faq" class="hover:text-white transition-colors">FAQ</a></li>
+              <li><a href="index.html#peta-lokasi" class="hover:text-white transition-colors">Lokasi</a></li>
+            </ul>
+          </div>
+
+          <!-- Informasi -->
+          <div class="space-y-4">
+            <h3 class="text-sm font-bold text-white">Informasi</h3>
+            <ul class="space-y-3 text-sm text-[#FDE8E8]">
+              <li><a href="index.html#tim" class="hover:text-white transition-colors">Karier</a></li>
+              <li><a href="index.html#blog" class="hover:text-white transition-colors">Blog</a></li>
+              <li><a href="index.html#galeri" class="hover:text-white transition-colors">Galeri</a></li>
+              <li><a href="index.html#privasi" class="hover:text-white transition-colors">Kebijakan privasi</a></li>
+              <li><a href="index.html#aset" class="hover:text-white transition-colors">Kredit aset</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Garis Pemisah & Copyright -->
+      <div class="border-t border-white/25 pt-7">
+        <p class="text-xs sm:text-sm text-[#FDE8E8]">
+          &copy; 2026 taNtak. Hak cipta dilindungi undang-undang.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Tutup menu mobile otomatis saat link diklik
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
